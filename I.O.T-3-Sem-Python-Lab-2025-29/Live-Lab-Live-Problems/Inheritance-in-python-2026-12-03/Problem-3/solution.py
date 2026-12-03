@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 3 (Q.3 Vehicle System)
 # Score: 1/1 (5/5 Test Cases Passed)
-# Synced: Thursday, December 3, 2026 at 9:48 AM
+# Synced: Thursday, December 3, 2026 at 9:52 AM
 
 # Write your Python solution below
 class vehicle:
