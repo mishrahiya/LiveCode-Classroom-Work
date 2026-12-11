@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (Smart Device Hierarchy (Multilevel + Multiple))
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, December 11, 2026 at 10:01 AM
+# Synced: Friday, December 11, 2026 at 10:02 AM
 
 # Write your Python solution below
 class device:
